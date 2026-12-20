@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
@@ -17,6 +18,7 @@ export default defineConfig({
     },
     enforce:'post',
     generateBundle(_,bundle){
+      this.emitFile({type:'asset',fileName:'LICENSE',source:readFileSync('LICENSE','utf8')})
       const index=bundle['index.html']
       if(index?.type==='asset')this.emitFile({type:'asset',fileName:'three.html',source:index.source})
     }

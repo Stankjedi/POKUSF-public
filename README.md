@@ -39,4 +39,10 @@ npm start
 - `src/three/main.ts`에서 장면과 캐릭터, 입력 및 렌더링을 구성한다.
 - `src/movement.ts`, `src/ground.ts`와 `src/dynamics.ts`에서 동작, 발 접지, 보조 움직임을 계산한다. 수학 연산 일부에 Babylon.js의 벡터와 행렬 모듈을 사용한다.
 - `public/models`에 실행용 모델이 있다. Serin.glb는 개발 서버 실행 또는 빌드 전에 model-parts에서 자동으로 복원한다. 원본 제작 프로그램 없이도 실행과 빌드가 가능하다.
-- [저작물 출처와 라이선스](public/credits/README.md)을 확인할 수 있다.
+- [제3자 저작물 출처와 라이선스](public/credits/README.md)를 확인할 수 있다.
+
+## 라이선스
+
+POKUSF 자체 코드와 에셋에는 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)가 적용됩니다. Anthropic 및 라이선스에서 정의한 제외 대상에는 사용 권한을 부여하지 않습니다. 그 외 이용자는 고지 유지 등 라이선스 조건에 따라 상업적 이용, 수정 및 재배포가 가능합니다.
+
+[제3자 저작물](public/credits/README.md)에는 각 저작물의 기존 라이선스가 적용됩니다.
