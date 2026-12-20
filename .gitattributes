@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.glb binary
+*.wav binary
+*.gz binary
+*.png binary
+*.webp binary
+*.hdr binary
+*.woff2 binary
+*.blend binary
+*.env binary
+public/credits/* -text -whitespace
+tools/portable/Node.LICENSE.txt -text -whitespace
+model-parts/* binary

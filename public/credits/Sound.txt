@@ -1,0 +1,33 @@
+POKUSF · Room recordings
+
+The sample library public/audio/residence.wav contains edited CC0 recordings.
+License https://creativecommons.org/publicdomain/zero/1.0/
+Original recordings remain the work of their respective recordists.
+
+Joseph SARDIN · BigSoundBank
+Footsteps, Shoe on Concrete · 0514.mp3
+https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html
+SHA-256 a1ef81474981815bf31ec022cb8a338a454c0b5d40f3364ec0a2c662eb5f2bed
+Steps (slipper on tiling) · 0179.mp3
+https://bigsoundbank.com/steps-slipper-on-tiling-s0179.html
+SHA-256 04a791eb19e316f608989f60e2820a94a85b82826ef2d11a0973e135c55cf1f9
+Paris by Night · 0680.mp3
+https://bigsoundbank.com/paris-la-nuit-s0680.html
+SHA-256 3acef3f248c8a8af23c6fef1b31d18000fcd77a14ca952f35ff2d233ac7c307c
+
+DavidGreck · BigSoundBank
+Heels #1 · 0166.mp3
+https://bigsoundbank.com/heels-s0166.html
+SHA-256 f906a60066ac22619a4f70ce6ff27a4df82af336ffa1b9123555eeec29f8a238
+
+Versilian Studios LLC · Versilian Community Sample Library
+Steinway B, close microphone · JHPiano_NoSus_Close_D4_vl2_rr1.wav
+https://github.com/sgossner/VCSL/blob/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_D4_vl2_rr1.wav
+https://github.com/sgossner/VCSL/blob/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/LICENSE
+SHA-256 583cc59c22286511ef2964520bfb256caadcc33fe21d2bad5b30b8e7e3cc18a0
+
+The supplied studio cuts were filtered, isolated and crossfaded for the game.
+The keyboard score, weather, interface and cloth sounds are original to this project.
+To remaster, collect the MP3 files from each recording page and the WAV from
+the pinned library revision. Run tools/audio/make_bank.py with that directory.
+The game uses only local files and works without network services.

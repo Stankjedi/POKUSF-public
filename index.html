@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#161b26">
+  <title>세린 · POKUSF</title>
+  <link rel="icon" href="/star.svg">
+  <style>body,html{margin:0;background:#101823;color:white;overflow:hidden;width:100%;height:100%}*{box-sizing:border-box}</style>
+</head>
+<body>
+  <canvas id="game" tabindex="0" aria-label="세린 3D 스튜디오. 마우스로 회전, 휠로 확대, WASD 이동, Shift 달리기, Space 회피"></canvas>
+  <div id="hud" hidden></div>
+  <div id="loading" role="status"><img src="/star.svg" alt=""><div>POKUSF</div><h1>Serin</h1>
+    <progress max="1" value=".05"></progress><span>세린의 스튜디오를 준비하고 있습니다</span><button hidden>다시 열기</button></div>
+  <script type="module" src="/src/three/main.ts"></script>
+</body>
+</html>
