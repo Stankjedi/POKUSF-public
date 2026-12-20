@@ -2,6 +2,13 @@
 
 Three.js로 제작하는 실시간 캐릭터 스튜디오다. 의상 여덟 벌과 머리 여덟 종류를 교체하고, 실내를 걸으며 자세와 소재를 살펴볼 수 있다. 한 벌의 143관절 뼈대에 보행과 발 디딤, 표정과 시선, 모발과 원단의 움직임을 연결한다.
 
+<p align="center">
+  <a href="docs/renders/POKUSF-Face.png"><img src="docs/renders/POKUSF-Face.png" width="48%" alt="세린의 얼굴 클로즈업"></a>
+  <a href="docs/renders/POKUSF-Body.png"><img src="docs/renders/POKUSF-Body.png" width="48%" alt="세린의 전신 정면 모습"></a>
+</p>
+
+<p align="center">Three.js 실시간 렌더링 · 이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+
 ## 실행
 
 Node.js 24와 그래픽 가속을 켠 WebGL 2 브라우저가 필요하다. 의존성 설치 후 다음 순서로 개발 서버를 시작한다.
